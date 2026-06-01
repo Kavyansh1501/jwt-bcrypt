@@ -1,0 +1,75 @@
+/* Full page background */
+.login-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: 'Poppins', sans-serif;
+
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Title */
+.login-container h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Glass card effect */
+.login-container {
+    gap: 10px;
+}
+
+/* Form box */
+.login-container input,
+.login-container button,
+.login-container p {
+    width: 280px;
+}
+
+/* Inputs */
+.login-container input {
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+/* Button */
+.login-container button {
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: #ff4b5c;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.login-container button:hover {
+    background: #ff1e3c;
+    transform: scale(1.05);
+}
+
+/* Error message */
+.error {
+    color: #ffdddd;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
